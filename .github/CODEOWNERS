@@ -3,7 +3,7 @@
 # In this sandbox, it's simple: Carrie is the default owner.
 
 # Default owner for everything in the repo
-*       @CouldBeYourMom
+*       @Carrie-Graves
 
 # Example: assign ownership for specific folders/files (uncomment & edit as needed)
 # /docs/     @teammate1

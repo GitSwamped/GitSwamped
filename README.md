@@ -44,5 +44,5 @@ For **all setup and workflow steps**, see **[CONTRIBUTING.md](./CONTRIBUTING.md)
 
 ## 👥 Contributors  
 
-- Carrie Ruble – [@CouldBeYourMom](https://github.com/CouldBeYourMom)  
+- Carrie Graves — [@Carrie-Graves](https://github.com/Carrie-Graves) 
 - And YOU! 🌟  
